@@ -1,0 +1,12 @@
+{
+	"angular": "images/angular.png",
+	"CSS3": "images/CSS3.jpg",
+	"github": "images/github.png",
+	"HTML5": "images/HTML5.png",
+	"jest": "images/jest.png",
+	"mongodb": "images/mongodb.png",
+	"python": "images/python.png",
+	"react": "images/react.png",
+	"vuejs": "images/vuejs.png",
+	"gulpjs": "images/gulpjs.png"
+}
